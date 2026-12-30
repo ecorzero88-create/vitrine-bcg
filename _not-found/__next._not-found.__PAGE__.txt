@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+2:I[26105,["/vitrine-bcg/_next/static/chunks/3fntmmi971322.js","/vitrine-bcg/_next/static/chunks/2wiwxpf7u3z7k.js","/vitrine-bcg/_next/static/chunks/44ec6c1q1p4z2.js"],"DecorContre3D"]
+3:I[22016,["/vitrine-bcg/_next/static/chunks/3fntmmi971322.js","/vitrine-bcg/_next/static/chunks/2wiwxpf7u3z7k.js","/vitrine-bcg/_next/static/chunks/44ec6c1q1p4z2.js"],""]
+4:I[97367,["/vitrine-bcg/_next/static/chunks/3fntmmi971322.js","/vitrine-bcg/_next/static/chunks/2wiwxpf7u3z7k.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/vitrine-bcg/_next/static/chunks/3fntmmi971322.js","/vitrine-bcg/_next/static/chunks/2wiwxpf7u3z7k.js"],"ViewportBoundary"]
+a:I[97367,["/vitrine-bcg/_next/static/chunks/3fntmmi971322.js","/vitrine-bcg/_next/static/chunks/2wiwxpf7u3z7k.js"],"MetadataBoundary"]
+b:I[27201,["/vitrine-bcg/_next/static/chunks/3fntmmi971322.js","/vitrine-bcg/_next/static/chunks/2wiwxpf7u3z7k.js"],"IconMark"]
+d:I[39756,["/vitrine-bcg/_next/static/chunks/3fntmmi971322.js","/vitrine-bcg/_next/static/chunks/2wiwxpf7u3z7k.js"],"default"]
+e:I[37457,["/vitrine-bcg/_next/static/chunks/3fntmmi971322.js","/vitrine-bcg/_next/static/chunks/2wiwxpf7u3z7k.js"],"default"]
+8:X
+10:X
+10:C
+0:{"buildId":"9CTyEJ2TWSID8NmDyOZ8T","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"relative flex flex-1 flex-col overflow-hidden bg-secondary lg:min-h-[40rem] lg:flex-row lg:items-center lg:px-12","children":[["$","div",null,{"className":"relative h-[45svh] min-h-64 lg:absolute lg:inset-y-0 lg:left-0 lg:h-auto lg:w-[135%]","children":["$","$L2",null,{}]}],["$","div",null,{"className":"relative z-10 mx-4 -mt-8 mb-8 flex flex-col items-center gap-4 rounded-xl bg-surface/90 p-6 text-center shadow-lg backdrop-blur-sm sm:mx-auto sm:max-w-md sm:p-8 lg:m-0 lg:max-w-sm lg:items-start lg:text-left","children":[["$","p",null,{"className":"text-sm font-semibold tracking-wide text-muted-foreground uppercase","children":"Erreur 404"}],["$","h1",null,{"className":"text-3xl font-bold","children":"Contré ! Page introuvable"}],["$","p",null,{"className":"text-muted-foreground","children":"La page que vous cherchez n'existe pas ou plus. Récupérez le ballon et relancez l'action depuis l'accueil."}],["$","$L3",null,{"href":"/","className":"mt-2 rounded-md bg-primary px-4 py-2 font-semibold text-primary-foreground","children":"Retour à l'accueil"}]]}]]}],[["$","script","script-0",{"src":"/vitrine-bcg/_next/static/chunks/44ec6c1q1p4z2.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Basket Club Gironcourt"}],["$","meta","1",{"name":"description","content":"Site du Basket Club Gironcourt. Le basket pour tous, du Baby aux Seniors."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/vitrine-bcg/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","link","4",{"rel":"icon","href":"/vitrine-bcg/icon.png?icon.2zscan189n-at.png","sizes":"512x512","type":"image/png"}],["$","$Lb","5",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":"$@c","staleTime":"$8","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Ld",null,{"parallelRouterKey":"children","template":["$","$Le",null,{}]}]]}],"isPartial":"$@f","staleTime":"$8","varyParams":"$10"}],"isUpgradeableISRFallback":false,"a":"$@11","rootVaryParams":null,"needsRuntimeRequest":"$@12"}
+6:null
+12:true
+8:300
+8:C
+11:0
+c:"$undefined"
+f:"$undefined"
+7:"$undefined"

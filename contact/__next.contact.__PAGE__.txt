@@ -1,0 +1,20 @@
+1:"$Sreact.fragment"
+2:I[97367,["/vitrine-bcg/_next/static/chunks/3fntmmi971322.js","/vitrine-bcg/_next/static/chunks/2wiwxpf7u3z7k.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+7:I[97367,["/vitrine-bcg/_next/static/chunks/3fntmmi971322.js","/vitrine-bcg/_next/static/chunks/2wiwxpf7u3z7k.js"],"ViewportBoundary"]
+8:I[97367,["/vitrine-bcg/_next/static/chunks/3fntmmi971322.js","/vitrine-bcg/_next/static/chunks/2wiwxpf7u3z7k.js"],"MetadataBoundary"]
+9:I[27201,["/vitrine-bcg/_next/static/chunks/3fntmmi971322.js","/vitrine-bcg/_next/static/chunks/2wiwxpf7u3z7k.js"],"IconMark"]
+b:I[39756,["/vitrine-bcg/_next/static/chunks/3fntmmi971322.js","/vitrine-bcg/_next/static/chunks/2wiwxpf7u3z7k.js"],"default"]
+c:I[37457,["/vitrine-bcg/_next/static/chunks/3fntmmi971322.js","/vitrine-bcg/_next/static/chunks/2wiwxpf7u3z7k.js"],"default"]
+6:X
+e:X
+e:C
+0:{"buildId":"9CTyEJ2TWSID8NmDyOZ8T","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"children":["$","div",null,{"className":"mx-auto w-full max-w-none px-4 py-8 sm:px-6 lg:px-8 ","children":["$","div",null,{"className":"mx-auto w-full max-w-5xl","children":[["$","div",null,{"className":"mb-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between","children":[["$","div",null,{"className":"flex gap-3","children":[["$","span",null,{"aria-hidden":"true","className":"w-1.5 shrink-0 self-stretch rounded-full bg-primary"}],["$","div",null,{"children":[["$","h1",null,{"className":"text-2xl font-bold text-surface-foreground","children":"Contact"}],["$","p",null,{"className":"mt-1 text-sm text-muted-foreground","children":"Une question ? Écrivez-nous."}]]}]]}],null]}],["$","div",null,{"className":"rounded-lg border border-border bg-surface p-6 text-surface-foreground shadow-sm ","children":[null,["$","dl",null,{"className":"grid gap-4 sm:grid-cols-[8rem_1fr]","children":[["$","dt",null,{"className":"font-semibold","children":"E-mail"}],["$","dd",null,{"children":["$","a",null,{"href":"mailto:contact@bc-gironcourt.example","className":"underline","children":"contact@bc-gironcourt.example"}]}],["$","dt",null,{"className":"font-semibold","children":"Téléphone"}],["$","dd",null,{"children":["$","a",null,{"href":"tel:0353010088","className":"underline","children":"03 53 01 00 88"}]}],["$","dt",null,{"className":"font-semibold","children":"Adresse"}],["$","dd",null,{"children":["Gymnase municipal, 1 rue de l'Exemple",", ","88170 Gironcourt-sur-Vraine"]}]]}],null]}]]}]}]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":"$@5","staleTime":"$6","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L7",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L8",null,{"children":["$","$3",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Contact — Basket Club Gironcourt"}],["$","meta","1",{"name":"description","content":"Site du Basket Club Gironcourt. Le basket pour tous, du Baby aux Seniors."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/vitrine-bcg/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","link","4",{"rel":"icon","href":"/vitrine-bcg/icon.png?icon.2zscan189n-at.png","sizes":"512x512","type":"image/png"}],["$","$L9","5",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":"$@a","staleTime":"$6","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","template":["$","$Lc",null,{}]}]]}],"isPartial":"$@d","staleTime":"$6","varyParams":"$e"}],"isUpgradeableISRFallback":false,"a":"$@f","rootVaryParams":null,"needsRuntimeRequest":"$@10"}
+4:null
+10:true
+6:300
+6:C
+f:0
+a:"$undefined"
+d:"$undefined"
+5:"$undefined"
